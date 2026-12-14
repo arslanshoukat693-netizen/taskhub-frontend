@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172238;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 48px 24px 24px;
+}
+
+.welcome-card {
+  width: min(100%, 600px);
+  padding: 56px;
+  border: 1px solid #e8ebf2;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgb(34 53 89 / 8%);
+}
+
+.brand-mark {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 15px;
+  background: #5256db;
+  color: #fff;
+  font-family: 'Manrope', sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.eyebrow,
+.status-label {
+  color: #757c91;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.eyebrow {
+  margin: 36px 0 12px;
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(32px, 6vw, 44px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+
+.intro {
+  max-width: 440px;
+  margin: 18px 0 32px;
+  color: #697287;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.status-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #e8ebf2;
+  border-radius: 14px;
+  background: #fafbfe;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: #25a878;
+  box-shadow: 0 0 0 4px #e2f5ee;
+}
+
+.status-dot.offline {
+  background: #d65050;
+  box-shadow: 0 0 0 4px #fae9e9;
+}
+
+.status-label {
+  margin: 0 0 5px;
+}
+
+.status-value {
+  margin: 0;
+  color: #263149;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+footer {
+  position: absolute;
+  bottom: 24px;
+  color: #9198a9;
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  .welcome-card {
+    padding: 36px 24px;
+  }
+
+  footer {
+    position: static;
+    margin-top: 24px;
+  }
+
+  .page {
+    align-content: center;
+  }
+}
